@@ -18,7 +18,6 @@ uses
 begin
   CONST MultiThreaded= FALSE; // True => Only if we need to use multithreading in the Log.
   AppData:= TAppData.Create('LightSaber Resizer Test', '', MultiThreaded); { Absolutelly critical if you use the SaveForm/LoadForm functionality. This string will be used as the name of the INI file. }
-  Application.MainFormOnTaskbar:= TRUE;
   AppData.CreateMainForm(TfrmResample, asFull);
 
   { Optional: Via Autopilot, Claude can run/debug/test this program for you.
