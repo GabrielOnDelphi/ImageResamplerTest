@@ -94,3 +94,6 @@ ResamplerTester.dsv
 # Temporary files of Claude Code sessions
 Temp/
 desktop.ini
+CLAUDE.md
+/ToDo
+ResamplerTester.delphilsp.json
